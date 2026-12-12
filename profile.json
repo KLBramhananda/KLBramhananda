@@ -209,7 +209,7 @@
         "status": "Currently Working On",
         "progress": true,
         "description": "AI-powered talent acquisition platform with recruiter, candidate, guest, hiring manager and admin modules, and secure multi-tenant data isolation.",
-        "tech": ["Node.js", "TypeScript", "PostgreSQL", "Microservices", "API Gateway", "RBAC"],
+        "tech": ["Node.js", "TypeScript", "PostgreSQL", "Microservices", "API Gateway", "RBAC", "Product Management", "Requirements Analysis"],
         "challenge": "Recruiters, hiring managers and admins across multiple client companies need one platform — with strict client data isolation and the right access for every role.",
         "solution": "Node.js + TypeScript microservices behind an API Gateway, PostgreSQL Row-Level Security with tenant-aware authorization, and role-based access control for recruiters, hiring managers and admins.",
         "outcome": "Leading a 10+ member team across all modules; delivered Release 1 with the market-required feature set; 400+ features analysed against Figma, codebase, APIs and Jira.",
