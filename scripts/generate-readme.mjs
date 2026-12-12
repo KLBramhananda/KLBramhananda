@@ -48,6 +48,10 @@ const BADGES = {
   MySQL: { color: "4479A1", logo: "mysql" },
   AWS: { color: "FF9900", logo: "amazonwebservices" },
   "SAP BTP": { color: "0FAAFF", logo: "sap" },
+  "SAP CAP": { color: "0FAAFF", logo: "sap" },
+  "ERPNext / Frappe": { color: "0089FF" },
+  "AI Agents": { color: "7C4DFF" },
+  "Vector Databases": { color: "009688" },
   "SAP HANA Cloud": { color: "0FAAFF", logo: "sap" },
   ERPNext: { color: "0089FF" },
   Git: { color: "F05032", logo: "git" },
@@ -186,6 +190,10 @@ ${rows.map(([k, v]) => `${k.padEnd(pad)} : ${v}`).join("\n")}
 
 function tech(p) {
   const groups = p.site.readme.tech.map((g) => `### ${g.title}\n${g.items.map(badge).join("\n")}`);
+  // Learning only: not professional or client experience.
+  groups.push(
+    `### 🌱 Currently Learning / Exploring\n${p.learning.map(badge).join("\n")}\n\n<sub>Self-driven learning through practice projects, not professional or client experience.</sub>`,
+  );
   return `## 🛠️ Tech Arsenal
 
 <div align="center">

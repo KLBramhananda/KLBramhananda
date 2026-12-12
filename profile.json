@@ -122,6 +122,7 @@
       "note": "Learning project only — not client work."
     }
   ],
+  "learning": ["SAP BTP", "SAP CAP", "ERPNext / Frappe", "AI Agents", "Vector Databases"],
   "skills": [
     { "group": "Languages", "items": ["Java 21", "JavaScript", "TypeScript", "Python", "SQL"] },
     { "group": "Backend", "items": ["Spring Boot", "Node.js", "FastAPI", "REST APIs", "Microservices", "API Gateway", "Apache Kafka"] },

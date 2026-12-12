@@ -116,6 +116,15 @@ status     : Open to Software Engineer, Java Backend, Full Stack & AI roles 🚀
 ![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
 ![Agile](https://img.shields.io/badge/Agile%20%2F%20Scrum-%23424242.svg?style=for-the-badge)
 
+### 🌱 Currently Learning / Exploring
+![SAP BTP](https://img.shields.io/badge/SAP%20BTP-%230FAAFF.svg?style=for-the-badge&logo=sap&logoColor=white)
+![SAP CAP](https://img.shields.io/badge/SAP%20CAP-%230FAAFF.svg?style=for-the-badge&logo=sap&logoColor=white)
+![ERPNext / Frappe](https://img.shields.io/badge/ERPNext%20%2F%20Frappe-%230089FF.svg?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-%237C4DFF.svg?style=for-the-badge)
+![Vector Databases](https://img.shields.io/badge/Vector%20Databases-%23009688.svg?style=for-the-badge)
+
+<sub>Self-driven learning through practice projects, not professional or client experience.</sub>
+
 </div>
 
 <!-- PROFILE:TECH:END -->
