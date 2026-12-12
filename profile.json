@@ -1,0 +1,265 @@
+{
+  "updated": "2026-12-12",
+  "name": "Bramhananda K L",
+  "headline": "Software Engineer | Java · Spring Boot · Node.js · React | Multi-Tenant SaaS & AI Integration",
+  "contact": {
+    "email": "bramhanandakl2030@gmail.com",
+    "phone": "+91 7676068819",
+    "location": "Bengaluru, India",
+    "linkedin": "https://www.linkedin.com/in/bramhanandakl/",
+    "github": "https://github.com/KLBramhananda",
+    "portfolio": "https://klbramhananda-portfolio.vercel.app/"
+  },
+  "yearsOfExperience": "2.4",
+  "summary": "Software Engineer with 2.4 years of experience building backend microservices and full-stack features with Java, Spring Boot, Node.js, TypeScript and React. On 10xTA, a multi-tenant AI talent-acquisition SaaS, combines hands-on development with leading a 10+ member team as project lead and business analyst: writing requirements and user stories, clarifying scope with developers and demoing to the product owner. Delivered Release 1 with the market-required feature set. Experienced with Kafka, MongoDB, PostgreSQL Row-Level Security, API Gateway and LLM integration.",
+  "summaryFirstPerson": "I'm a Software Engineer with 2.4 years of experience building backend microservices and full-stack features with Java, Spring Boot, Node.js, TypeScript and React. On 10xTA, a multi-tenant AI talent-acquisition SaaS, I combine hands-on development with leading a 10+ member team as project lead and business analyst: writing requirements and user stories, clarifying scope with developers and demoing to the product owner. I delivered Release 1 with the market-required feature set, and I'm experienced with Kafka, MongoDB, PostgreSQL Row-Level Security, API Gateway and LLM integration.",
+  "experience": [
+    {
+      "company": "HG Infotech",
+      "role": "Software Engineer",
+      "location": "Bengaluru, India",
+      "workMode": "On-site",
+      "emoji": "🚀",
+      "period": "Feb 2025 – Present",
+      "projects": [
+        {
+          "name": "10xTA",
+          "emoji": "🟢",
+          "title": "AI-Powered Talent Acquisition Platform (B2B Multi-Tenant SaaS)",
+          "period": "Apr 2026 – Present",
+          "current": true,
+          "assignment": "Additional responsibility assigned by the CEO: Project Lead – Product & Business Analysis",
+          "focus": [
+            "Node.js",
+            "TypeScript",
+            "PostgreSQL (RLS)",
+            "Microservices",
+            "API Gateway",
+            "RBAC",
+            "Team Leadership",
+            "Business Analysis",
+            "Agile/Scrum"
+          ],
+          "readmeTags": [
+            "Node.js",
+            "TypeScript",
+            "PostgreSQL",
+            "RLS",
+            "RBAC",
+            "Microservices",
+            "API Gateway",
+            "Team Leadership",
+            "Business Analysis"
+          ],
+          "bullets": [
+            "Lead a 10+ member team of developers, QA engineers and designers across all 10xTA modules (Recruiter, Candidate, Guest, Hiring Manager and Admin), owning technical planning, Jira task breakdown, dependencies and delivery coordination while continuing hands-on development.",
+            "Act as business analyst for the product owner: gather and write requirements and user stories, clarify scope for developers, run product demos and analyse competitors to shape feature priorities.",
+            "Delivered Release 1, shipping the market-required feature set to users.",
+            "Developed role-based access control (RBAC) for recruiters, hiring managers and administrators, and built Hiring Manager and Admin module features.",
+            "Build RESTful APIs with Node.js and TypeScript for jobs, candidates, applications, interviews and scheduling, following microservices and API Gateway patterns.",
+            "Implement multi-tenant PostgreSQL with Row-Level Security (RLS) and tenant-aware authorization to isolate client data.",
+            "Analysed 400+ product features against Figma designs, the codebase, APIs, database models and Jira to identify implementation gaps, risks, dependencies and roadmap priorities."
+          ]
+        },
+        {
+          "name": "Fastays",
+          "displayName": "Fastays.com",
+          "emoji": "✈️",
+          "title": "B2C Travel Booking Platform (Flights, Hotels, Tours, Buses)",
+          "period": "Feb 2025 – Mar 2026",
+          "focus": ["Java", "Spring Boot", "MongoDB", "React", "Kafka", "API Gateway", "REST APIs"],
+          "readmeTags": ["Java", "Spring Boot", "MongoDB", "Kafka", "API Gateway", "React"],
+          "bullets": [
+            "Designed and developed scalable backend microservices using Java, Spring Boot and MongoDB.",
+            "Designed low-latency, high-throughput REST APIs for real-time booking and payment flows.",
+            "Implemented event-driven communication with Apache Kafka, improving scalability, reliability and fault tolerance.",
+            "Implemented an API Gateway to improve inter-service communication, security and performance.",
+            "Integrated third-party APIs for real-time availability of flights, hotels, tours and buses.",
+            "Developed 5+ responsive frontend modules using React and JavaScript."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "HG Infotech",
+      "role": "Junior Software Engineer",
+      "location": "Bengaluru",
+      "emoji": "🌱",
+      "period": "Aug 2024 – Jan 2025",
+      "projects": [
+        {
+          "name": "Procurement Service Platform",
+          "emoji": "📦",
+          "focus": ["Java", "Spring Boot", "MongoDB", "JavaScript", "HTML/CSS", "Process Automation", "AI"],
+          "readmeTags": ["Java", "Spring Boot", "MongoDB", "JavaScript", "HTML", "CSS"],
+          "bullets": [
+            "Built full-stack procurement modules for Sales, HR and Finance teams using Java, Spring Boot, MongoDB, JavaScript, HTML and CSS.",
+            "Reduced manual coordination effort by 35% through process automation.",
+            "Contributed to AI-assisted candidate matching and recruitment workflow features."
+          ]
+        }
+      ]
+    }
+  ],
+  "personalProjects": [
+    {
+      "name": "S2P Matrix",
+      "title": "AI-Assisted Source-to-Pay Procurement Suite",
+      "kind": "Personal project",
+      "period": "Apr 2026 – Jul 2026",
+      "tech": ["Python", "FastAPI", "SQLAlchemy", "MySQL", "React", "SAP HANA Cloud", "LLM"],
+      "bullets": [
+        "Built a source-to-pay procurement suite with FastAPI, SQLAlchemy, MySQL and React, integrated with SAP HANA Cloud, including an LLM-based assistant for purchase-order validation and risk detection."
+      ]
+    }
+  ],
+  "learningProjects": [
+    {
+      "name": "KeeMeds",
+      "title": "ERPNext + Frappe exploration for healthcare commerce",
+      "kind": "Internal learning project",
+      "description": "Exploring ERPNext + Frappe for a healthcare commerce use case (catalog, orders, compliance workflows).",
+      "note": "Learning project only — not client work."
+    }
+  ],
+  "skills": [
+    { "group": "Languages", "items": ["Java 21", "JavaScript", "TypeScript", "Python", "SQL"] },
+    { "group": "Backend", "items": ["Spring Boot", "Node.js", "FastAPI", "REST APIs", "Microservices", "API Gateway", "Apache Kafka"] },
+    { "group": "Frontend", "items": ["React.js", "HTML", "CSS"] },
+    { "group": "Databases", "items": ["PostgreSQL (RLS)", "MySQL", "MongoDB", "SAP HANA Cloud"] },
+    { "group": "AI", "items": ["Spring AI", "LLM Integration", "RAG", "AI Chatbots"] },
+    { "group": "Cloud & Tools", "items": ["AWS", "CI/CD", "Git & GitHub", "Jira", "SAP BTP", "ERPNext"] },
+    {
+      "group": "Product & Delivery",
+      "items": ["Requirements Analysis", "User Stories", "Agile/Scrum", "Sprint Planning", "Product Demos", "Competitor Analysis"]
+    }
+  ],
+  "certifications": [
+    { "name": "AWS Certified Cloud Practitioner", "issuer": "Amazon Web Services (AWS)", "year": "2024" },
+    { "name": "Java (Basic)", "issuer": "HackerRank", "year": "2023" },
+    { "name": "Python (Basic)", "issuer": "HackerRank", "year": "2023" },
+    { "name": "MySQL Basics", "issuer": "Great Learning", "year": "2022" },
+    { "name": "Python Fundamentals", "issuer": "Great Learning", "year": "2022" },
+    { "name": "Full Stack Web Development + DSA (training)", "issuer": "Cuvette", "year": "2024" }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech",
+      "field": "Electronics & Communication Engineering",
+      "institution": "Reva University",
+      "score": "CGPA 7.8",
+      "period": "2021–2024"
+    },
+    {
+      "degree": "Diploma",
+      "field": "Electronics & Communication Engineering",
+      "institution": "GPT Turuvekere",
+      "score": "83%",
+      "period": "2018–2021"
+    }
+  ],
+  "site": {
+    "roles": ["Software Engineer", "Java · Spring Boot", "Node.js · React", "AI Integration"],
+    "roleLine": "Software Engineer · Java · Spring Boot · Node.js · React · AI",
+    "tagline": "Building scalable backend microservices and full-stack products with Java, Spring Boot, Node.js and React — and leading the team that ships them.",
+    "focus": ["Java", "Spring Boot", "Node.js", "React", "AI"],
+    "status": "open to opportunities",
+    "openTo": "Open to Software Engineer, Java backend, full-stack and AI application roles",
+    "meta": {
+      "title": "Bramhananda K L — Software Engineer · Java · Spring Boot · Node.js · React",
+      "description": "Portfolio of Bramhananda K L — Software Engineer (2.4 yrs) building backend microservices and full-stack products with Java, Spring Boot, Node.js, TypeScript and React; project lead on 10xTA, a multi-tenant AI SaaS."
+    },
+    "readme": {
+      "bannerDesc": "Software Engineer | Java | Spring Boot | Node.js | TypeScript | React | AI",
+      "typingLines": [
+        "Software Engineer @ HG Infotech",
+        "Project Lead – 10xTA (Multi-Tenant AI SaaS)",
+        "Java | Spring Boot | Kafka | Microservices",
+        "Node.js | TypeScript | PostgreSQL RLS | React",
+        "Always learning. Always building."
+      ],
+      "building": "10xTA — AI-Powered Talent Acquisition (B2B SaaS)",
+      "role": "Software Engineer + Project Lead (Product & BA)",
+      "stack": "Java · Spring Boot · Node.js · TypeScript · React",
+      "company": "HG Infotech, Bengaluru (On-site)",
+      "lead": "Project Lead – Product & Business Analysis (10xTA, 10+ member team)",
+      "focus": "Full Stack · Multi-Tenant SaaS · Enterprise Applications · AI Integration",
+      "speciality": "Java · Spring Boot · Node.js · TypeScript · PostgreSQL (RLS) · Kafka · React",
+      "status": "Open to Software Engineer, Java Backend, Full Stack & AI roles 🚀",
+      "tech": [
+        {
+          "title": "🔷 Backend & Core",
+          "items": ["Node.js", "TypeScript", "Java", "Spring Boot", "Kafka", "Python", "FastAPI", "Microservices", "API Gateway"]
+        },
+        { "title": "🤖 AI", "items": ["LLM Integration", "Spring AI", "RAG", "AI Chatbot", "Ollama"] },
+        { "title": "🔶 Frontend", "items": ["React", "JavaScript", "HTML5", "CSS3", "Tailwind"] },
+        {
+          "title": "🗄️ Data, Cloud & Enterprise",
+          "items": ["PostgreSQL", "MongoDB", "MySQL", "AWS", "SAP BTP", "SAP HANA Cloud", "ERPNext"]
+        },
+        { "title": "⚙️ Tools & Practices", "items": ["Git", "GitHub", "CI/CD", "Jira", "Postman", "Linux", "Agile"] }
+      ]
+    },
+    "projectCards": [
+      {
+        "name": "10xTA",
+        "tagline": "Talent Acquisition · B2B Multi-Tenant SaaS",
+        "role": "Project Lead (Product & Business Analysis) · Software Engineer",
+        "status": "Currently Working On",
+        "progress": true,
+        "description": "AI-powered talent acquisition platform with recruiter, candidate, guest, hiring manager and admin modules, and secure multi-tenant data isolation.",
+        "tech": ["Node.js", "TypeScript", "PostgreSQL", "Microservices", "API Gateway", "RBAC"],
+        "challenge": "Recruiters, hiring managers and admins across multiple client companies need one platform — with strict client data isolation and the right access for every role.",
+        "solution": "Node.js + TypeScript microservices behind an API Gateway, PostgreSQL Row-Level Security with tenant-aware authorization, and role-based access control for recruiters, hiring managers and admins.",
+        "outcome": "Leading a 10+ member team across all modules; delivered Release 1 with the market-required feature set; 400+ features analysed against Figma, codebase, APIs and Jira.",
+        "metric": "Release 1 delivered · 10+ team · Multi-tenant RLS"
+      },
+      {
+        "name": "Fastays",
+        "tagline": "Travel Booking Platform",
+        "role": "Backend & frontend engineer",
+        "status": "Completed",
+        "description": "B2C travel booking platform for flights, hotels, tours, and buses — real-time availability, booking, and payments.",
+        "tech": ["Java", "Spring Boot", "MongoDB", "Kafka", "React", "API Gateway"],
+        "challenge": "Real-time availability and bookings across flights, hotels, tours, and buses from multiple third-party providers.",
+        "solution": "Spring Boot microservices behind an API Gateway, Kafka event-driven communication, and low-latency REST APIs for booking and payments.",
+        "outcome": "A scalable, fault-tolerant booking backend plus 5+ responsive React frontend modules.",
+        "metric": "Event-driven · 5+ frontend modules"
+      },
+      {
+        "name": "Procurement Service Platform",
+        "tagline": "Internal procurement modules",
+        "role": "Junior software engineer",
+        "status": "Completed",
+        "description": "Full-stack procurement modules for Sales, HR and Finance teams, automating workflows that relied on manual coordination.",
+        "tech": ["Java", "Spring Boot", "MongoDB", "JavaScript", "HTML", "CSS"],
+        "challenge": "Procurement workflows across Sales, HR, and Finance relied on manual coordination.",
+        "solution": "Full-stack modules on Java, Spring Boot and MongoDB with JavaScript, HTML and CSS to automate procurement workflows, plus contributions to AI-assisted candidate matching and recruitment workflow features.",
+        "outcome": "Reduced manual coordination effort by 35% through process automation.",
+        "metric": "35% less manual coordination"
+      },
+      {
+        "name": "S2P Matrix",
+        "tagline": "AI-Assisted Source-to-Pay Procurement Suite",
+        "role": "Personal project (Apr–Jul 2026)",
+        "status": "Completed",
+        "description": "A source-to-pay procurement suite with an LLM-based assistant for purchase-order validation and risk detection, integrated with SAP HANA Cloud.",
+        "tech": ["Python", "FastAPI", "SQLAlchemy", "MySQL", "React", "SAP HANA Cloud", "LLM"],
+        "challenge": "Source-to-pay procurement spans suppliers, purchase orders and approvals, and errors or risks in purchase orders are easy to miss.",
+        "solution": "FastAPI, SQLAlchemy and MySQL behind a React frontend, integrated with SAP HANA Cloud, with an LLM-based assistant that validates purchase orders and flags risks.",
+        "outcome": "An end-to-end source-to-pay suite with AI-assisted purchase-order validation and risk detection, built as a personal project."
+      },
+      {
+        "name": "KeeMeds",
+        "tagline": "Healthcare Commerce · ERPNext",
+        "role": "Internal learning project",
+        "progress": true,
+        "description": "Exploring ERPNext + Frappe for a healthcare commerce use case — catalog, orders and compliance workflows.",
+        "tech": ["ERPNext", "Frappe", "Python", "MariaDB", "Docker"],
+        "challenge": "Healthcare commerce needs strict compliance, controlled catalogs, and reliable fulfillment — a good use case for learning how far ERPNext can be modelled to fit.",
+        "solution": "Exploring how ERPNext DocTypes and Frappe apps can model catalog, order and compliance workflows for this use case.",
+        "outcome": "Learning project only — not client work. Building hands-on familiarity with ERPNext and Frappe."
+      }
+    ]
+  }
+}

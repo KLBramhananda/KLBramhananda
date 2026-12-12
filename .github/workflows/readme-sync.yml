@@ -1,0 +1,49 @@
+name: Sync README from profile.json
+
+# Rebuilds the data-driven parts of README.md (between the
+# <!-- PROFILE:<NAME>:START/END --> markers) from profile.json, and commits
+# only when the README actually changed. A push made with GITHUB_TOKEN does
+# not start another workflow run, so this cannot loop.
+on:
+  push:
+    branches: [main]
+    paths:
+      - profile.json
+      - README.md
+      - scripts/generate-readme.mjs
+      - .github/workflows/readme-sync.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: readme-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Regenerate README
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Generate README from profile.json
+        run: node scripts/generate-readme.mjs
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README.md unchanged; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: sync README from profile.json"
+          git pull --rebase origin main
+          git push origin HEAD:main

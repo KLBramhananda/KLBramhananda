@@ -1,12 +1,15 @@
 <div align="center">
 
+<!-- PROFILE:HEADER:START -->
 <!-- ANIMATED BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:00ffe5,100:0d0d0d&height=210&section=header&text=BRAMHANANDA%20K%20L&fontSize=46&fontColor=00ffe5&fontAlignY=36&desc=Software%20Engineer%20%7C%20Node.js%20%7C%20TypeScript%20%7C%20Java%20%7C%20Spring%20Boot%20%7C%20React%20%7C%20SAP%20BTP&descAlignY=58&descSize=15&descColor=a0a0b0&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:00ffe5,100:0d0d0d&height=210&section=header&text=BRAMHANANDA%20K%20L&fontSize=46&fontColor=00ffe5&fontAlignY=36&desc=Software%20Engineer%20%7C%20Java%20%7C%20Spring%20Boot%20%7C%20Node.js%20%7C%20TypeScript%20%7C%20React%20%7C%20AI&descAlignY=58&descSize=15&descColor=a0a0b0&animation=twinkling" width="100%"/>
 
 <!-- TYPING ANIMATION -->
 <a href="https://klbramhananda-portfolio.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=00FFE5&center=true&vCenter=true&width=820&lines=Software+Engineer+%40+HG+Infotech;Leading+the+Recruiter+module+%40+10xTA;AI-Powered+Talent+Acquisition+%7C+B2B+Multi-Tenant+SaaS;Node.js+%7C+TypeScript+%7C+PostgreSQL+RLS+%7C+Microservices;Java+%7C+Spring+Boot+%7C+Kafka+%7C+React;Always+learning.+Always+building." alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=00FFE5&center=true&vCenter=true&width=820&lines=Software+Engineer+%40+HG+Infotech;Project+Lead+%E2%80%93+10xTA+(Multi-Tenant+AI+SaaS);Java+%7C+Spring+Boot+%7C+Kafka+%7C+Microservices;Node.js+%7C+TypeScript+%7C+PostgreSQL+RLS+%7C+React;Always+learning.+Always+building." alt="Typing intro"/>
 </a>
+
+<!-- PROFILE:HEADER:END -->
 
 <br/>
 
@@ -21,6 +24,7 @@
 
 <div align="center">
 
+<!-- PROFILE:WHOAMI:START -->
 ```
 ╔══════════════════════════════════════════════════════════════════╗
 ║                                                                  ║
@@ -28,34 +32,43 @@
 ║     Bramhananda K L — Software Engineer                          ║
 ║     Currently @ HG Infotech, Bengaluru                           ║
 ║     Building: 10xTA — AI-Powered Talent Acquisition (B2B SaaS)   ║
-║     Stack: Node.js · TypeScript · PostgreSQL · Java · React      ║
+║     Role: Software Engineer + Project Lead (Product & BA)        ║
+║     Stack: Java · Spring Boot · Node.js · TypeScript · React     ║
 ║                                                                  ║
 ║   > status                                                       ║
-║     Open to Full Stack, Backend & AI opportunities 🚀            ║
+║     Open to Software Engineer, Java Backend, Full Stack & AI     ║
+║     roles 🚀                                                     ║
 ║                                                                  ║
 ╚══════════════════════════════════════════════════════════════════╝
 ```
+
+<!-- PROFILE:WHOAMI:END -->
 
 </div>
 
 ---
 
+<!-- PROFILE:ABOUT:START -->
 ## ⚡ About Me
 
 ```yaml
 name       : Bramhananda K L
 role       : Software Engineer
 company    : HG Infotech, Bengaluru (On-site)
-experience : 2+ Years
+experience : 2.4 Years
+lead       : Project Lead – Product & Business Analysis (10xTA, 10+ member team)
 focus      : Full Stack · Multi-Tenant SaaS · Enterprise Applications · AI Integration
-speciality : Node.js · TypeScript · PostgreSQL (RLS) · Java · Spring Boot · React · SAP BTP
+speciality : Java · Spring Boot · Node.js · TypeScript · PostgreSQL (RLS) · Kafka · React
 email      : bramhanandakl2030@gmail.com
 portfolio  : https://klbramhananda-portfolio.vercel.app
-status     : Open to Full Stack, Backend & AI Opportunities 🚀
+status     : Open to Software Engineer, Java Backend, Full Stack & AI roles 🚀
 ```
+
+<!-- PROFILE:ABOUT:END -->
 
 ---
 
+<!-- PROFILE:TECH:START -->
 ## 🛠️ Tech Arsenal
 
 <div align="center">
@@ -73,7 +86,8 @@ status     : Open to Full Stack, Backend & AI Opportunities 🚀
 
 ### 🤖 AI
 ![LLM Integration](https://img.shields.io/badge/LLM%20Integration-%234285F4.svg?style=for-the-badge)
-![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-%230078D4.svg?style=for-the-badge)
+![Spring AI](https://img.shields.io/badge/Spring%20AI-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-%237C4DFF.svg?style=for-the-badge)
 ![AI Chatbot](https://img.shields.io/badge/AI%20Chatbot-%2300C853.svg?style=for-the-badge)
 ![Ollama](https://img.shields.io/badge/Ollama-%23000000.svg?style=for-the-badge)
 
@@ -104,27 +118,32 @@ status     : Open to Full Stack, Backend & AI Opportunities 🚀
 
 </div>
 
+<!-- PROFILE:TECH:END -->
+
 ---
 
+<!-- PROFILE:EXPERIENCE:START -->
 ## 💼 Work Experience
 
 > 💡 Click a project to expand it.
 
-### 🚀 Software Engineer — **HG Infotech** · Bengaluru *(Feb 2025 – Present)*
+### 🚀 Software Engineer — **HG Infotech** · Bengaluru, India · On-site *(Feb 2025 – Present)*
 
 <details open>
 <summary><b>🟢 10xTA — AI-Powered Talent Acquisition Platform (B2B Multi-Tenant SaaS)</b> · <i>Apr 2026 – Present</i></summary>
 <br/>
 
-- 🧭 Leading the **Recruiter module**, owning technical planning, Jira task breakdown, dependencies and delivery coordination across engineering and product teams
-- 🤖 Developing an **AI-powered interview scheduling system**: AI-conducted, human-led and hybrid interviews, with scheduling, rescheduling, cancellation and **RBAC** for recruiters, hiring managers and admins
-- ⚡ Building scalable **RESTful APIs with Node.js and TypeScript** for jobs, candidates, applications, interviews and scheduling, following microservices and API Gateway patterns
-- 🔐 Implementing secure **multi-tenant PostgreSQL** with **Row-Level Security (RLS)** and tenant-aware authorization for client data isolation
-- 🔍 Analysing **400+ product features** against Figma designs, the codebase, APIs, database models and Jira requirements to surface gaps, risks and roadmap priorities
-- ☁️ Participating in the **SAP HANA Cloud** and **SAP SuccessFactors** migration and environment configuration management
-- 🤝 Collaborating with product owners, architects, designers and QA in Agile/Scrum
+> 🎖️ *Additional responsibility assigned by the CEO: Project Lead – Product & Business Analysis*
 
-`Node.js` `TypeScript` `PostgreSQL` `RLS` `RBAC` `Microservices` `API Gateway` `SAP HANA Cloud` `SAP SuccessFactors`
+- 🧭 Lead a **10+** member team of developers, QA engineers and designers across all 10xTA modules (Recruiter, Candidate, Guest, Hiring Manager and Admin), owning technical planning, Jira task breakdown, dependencies and delivery coordination while continuing hands-on development
+- 📝 Act as business analyst for the product owner: gather and write requirements and user stories, clarify scope for developers, run product demos and analyse competitors to shape feature priorities
+- 🚀 Delivered **Release 1**, shipping the market-required feature set to users
+- 🛡️ Developed role-based access control (RBAC) for recruiters, hiring managers and administrators, and built Hiring Manager and Admin module features
+- ⚡ Build RESTful APIs with Node.js and TypeScript for jobs, candidates, applications, interviews and scheduling, following microservices and API Gateway patterns
+- 🔐 Implement multi-tenant PostgreSQL with Row-Level Security (RLS) and tenant-aware authorization to isolate client data
+- 🔍 Analysed **400+** product features against Figma designs, the codebase, APIs, database models and Jira to identify implementation gaps, risks, dependencies and roadmap priorities
+
+`Node.js` `TypeScript` `PostgreSQL` `RLS` `RBAC` `Microservices` `API Gateway` `Team Leadership` `Business Analysis`
 
 </details>
 
@@ -132,14 +151,14 @@ status     : Open to Full Stack, Backend & AI Opportunities 🚀
 <summary><b>✈️ Fastays.com — B2C Travel Booking Platform (Flights, Hotels, Tours, Buses)</b> · <i>Feb 2025 – Mar 2026</i></summary>
 <br/>
 
-- 🏗️ Designed and developed scalable backend **microservices** using Java, Spring Boot and MongoDB
-- ⚛️ Developed **5+ responsive frontend modules** using React, JavaScript and API integration
-- ⚡ Designed low-latency, high-throughput **REST APIs** for real-time booking and payment systems
-- 🔀 Implemented an **API Gateway** to improve inter-service communication, security and performance
-- 📡 Implemented **event-driven communication with Apache Kafka** for scalability, reliability and fault tolerance
-- 🌍 Integrated **third-party APIs** for real-time availability of flights, hotels, tours and buses
+- 🏗️ Designed and developed scalable backend microservices using Java, Spring Boot and MongoDB
+- ⚡ Designed low-latency, high-throughput REST APIs for real-time booking and payment flows
+- 📡 Implemented event-driven communication with Apache Kafka, improving scalability, reliability and fault tolerance
+- 🔀 Implemented an API Gateway to improve inter-service communication, security and performance
+- 🌍 Integrated third-party APIs for real-time availability of flights, hotels, tours and buses
+- ⚛️ Developed **5+** responsive frontend modules using React and JavaScript
 
-`Java` `Spring Boot` `MongoDB` `Kafka` `React` `API Gateway`
+`Java` `Spring Boot` `MongoDB` `Kafka` `API Gateway` `React`
 
 </details>
 
@@ -149,16 +168,23 @@ status     : Open to Full Stack, Backend & AI Opportunities 🚀
 <summary><b>📦 Procurement Service Platform</b></summary>
 <br/>
 
-- 🧩 Contributed to full-stack development using Java, Spring Boot, MongoDB, JavaScript, HTML and CSS
-- 🔄 Built internal modules to streamline procurement workflows across Sales, HR and Finance
-- 📉 **Reduced manual coordination efforts by 35%** through process automation
-- 🤖 Assisted in developing AI-assisted candidate matching and recruitment workflow features
+- 🧩 Built full-stack procurement modules for Sales, HR and Finance teams using Java, Spring Boot, MongoDB, JavaScript, HTML and CSS
+- 📉 Reduced manual coordination effort by **35%** through process automation
+- 🤖 Contributed to AI-assisted candidate matching and recruitment workflow features
 
-`Java` `Spring Boot` `MongoDB` `JavaScript`
+`Java` `Spring Boot` `MongoDB` `JavaScript` `HTML` `CSS`
 
 </details>
 
-> ✅ Promoted to Software Engineer within 6 months based on performance
+### 🧪 Personal & Learning Projects
+
+- 🤖 **S2P Matrix — AI-Assisted Source-to-Pay Procurement Suite** · *Personal project · Apr 2026 – Jul 2026*  
+  Built a source-to-pay procurement suite with FastAPI, SQLAlchemy, MySQL and React, integrated with SAP HANA Cloud, including an LLM-based assistant for purchase-order validation and risk detection.  
+  `Python` `FastAPI` `SQLAlchemy` `MySQL` `React` `SAP HANA Cloud` `LLM`
+- 📚 **KeeMeds — ERPNext + Frappe exploration for healthcare commerce** · *Internal learning project*  
+  Exploring ERPNext + Frappe for a healthcare commerce use case (catalog, orders, compliance workflows). Learning project only — not client work.
+
+<!-- PROFILE:EXPERIENCE:END -->
 
 ---
 
@@ -175,25 +201,24 @@ status     : Open to Full Stack, Backend & AI Opportunities 🚀
 
 | | |
 |---|---|
-| 🤖 | AI, human-led & hybrid interview scheduling |
+| 🧭 | Project lead for a 10+ member team across all modules |
+| 🚀 | Release 1 delivered with the market-required feature set |
 | 🔐 | Multi-tenant PostgreSQL with RLS |
-| 🛡️ | RBAC for recruiters, managers, admins |
+| 🛡️ | RBAC for recruiters, hiring managers, admins |
 | ⚡ | Node.js + TypeScript microservices |
-| 🧭 | Recruiter module lead |
 
 </td>
 <td width="50%" valign="top">
 
 ### 🤖 S2P Matrix
-*AI-Powered Source-to-Pay Procurement*
+*AI-Assisted Source-to-Pay Procurement · Personal project (Apr–Jul 2026)*
 
 | | |
 |---|---|
-| 🤖 | Procurement assistant with conversation memory |
-| 📦 | Vendors · RFQ · PO · GRN · Invoices |
-| 💳 | Payments, reconciliation, audit trail |
-| 📊 | Procurement dashboards & ERP console |
-| 🧠 | Extensible LLM architecture (local → cloud models) |
+| 🤖 | LLM-based assistant for purchase-order validation & risk detection |
+| ⚡ | FastAPI + SQLAlchemy backend |
+| 🗄️ | MySQL, integrated with SAP HANA Cloud |
+| ⚛️ | React frontend |
 
 </td>
 </tr>
@@ -238,29 +263,31 @@ status     : Open to Full Stack, Backend & AI Opportunities 🚀
 
 ---
 
-## 🏆 Achievements & Certifications
+<!-- PROFILE:CERTIFICATIONS:START -->
+## 🏆 Certifications
 
-```text
-🏅 Promoted from Junior Software Engineer to Software Engineer within 6 months
-🧭 Leading the Recruiter module of 10xTA, a B2B multi-tenant SaaS platform
-🔐 Built multi-tenant PostgreSQL isolation with Row-Level Security
-🔍 Analysed 400+ product features to drive roadmap priorities
-⚙️ Reduced manual coordination efforts by 35% through process automation
-📡 Implemented Kafka-based event-driven architectures
-☁️ SAP HANA Cloud & SAP SuccessFactors migration
-☕ Java – HackerRank Certified
-☁️ AWS Cloud Computing – AWS Training & Certification
-🎓 Full Stack Web Development + DSA Training
-```
+| Certification | Issuer | Year |
+|---------------|--------|------|
+| AWS Certified Cloud Practitioner | Amazon Web Services (AWS) | 2024 |
+| Java (Basic) | HackerRank | 2023 |
+| Python (Basic) | HackerRank | 2023 |
+| MySQL Basics | Great Learning | 2022 |
+| Python Fundamentals | Great Learning | 2022 |
+| Full Stack Web Development + DSA (training) | Cuvette | 2024 |
+
+<!-- PROFILE:CERTIFICATIONS:END -->
 
 ---
 
+<!-- PROFILE:EDUCATION:START -->
 ## 🎓 Education
 
 | Degree | Institute | Score | Year |
 |--------|-----------|-------|------|
-| B.Tech – ECE | Reva University | CGPA: 7.8 | 2021–2024 |
-| Diploma – ECE | GPT Turuvekere | 83% | 2018–2021 |
+| B.Tech – Electronics & Communication Engineering | Reva University | CGPA 7.8 | 2021–2024 |
+| Diploma – Electronics & Communication Engineering | GPT Turuvekere | 83% | 2018–2021 |
+
+<!-- PROFILE:EDUCATION:END -->
 
 ---
 
