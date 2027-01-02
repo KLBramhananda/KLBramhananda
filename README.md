@@ -1,16 +1,16 @@
 <div align="center">
 
 <!-- ANIMATED BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:00ffe5,100:0d0d0d&height=210&section=header&text=BRAMHANANDA%20K%20L&fontSize=46&fontColor=00ffe5&fontAlignY=36&desc=Software%20Engineer%20%7C%20Node.js%20%7C%20TypeScript%20%7C%20Java%20%7C%20Spring%20Boot%20%7C%20React%20%7C%20SAP%20BTP&descAlignY=58&descSize=15&descColor=a0a0b0&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:00ffe5,100:0d0d0d&height=210&section=header&text=BRAMHANANDA%20K%20L&fontSize=46&fontColor=00ffe5&fontAlignY=36&desc=Software%20Engineer%20%7C%20Node.js%20%7C%20TypeScript%20%7C%20Java%20%7C%20Spring%20Boot%20%7C%20React%20%7C%20Python&descAlignY=58&descSize=15&descColor=a0a0b0&animation=twinkling" width="100%"/>
 
 <!-- TYPING ANIMATION -->
-<a href="https://klbramhananda-portfolio.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=00FFE5&center=true&vCenter=true&width=820&lines=Software+Engineer+%40+HG+Infotech;Leading+the+Recruiter+module+%40+10xTA;AI-Powered+Talent+Acquisition+%7C+B2B+Multi-Tenant+SaaS;Node.js+%7C+TypeScript+%7C+PostgreSQL+RLS+%7C+Microservices;Java+%7C+Spring+Boot+%7C+Kafka+%7C+React;Always+learning.+Always+building." alt="Typing intro"/>
+<a href="https://bk-portfolios.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=00FFE5&center=true&vCenter=true&width=820&lines=Software+Engineer+%40+HG+Infotech;Project+Lead+%40+10xTA;AI-Powered+Talent+Acquisition+%7C+B2B+Multi-Tenant+SaaS;Node.js+%7C+TypeScript+%7C+PostgreSQL+RLS+%7C+Microservices;Java+%7C+Spring+Boot+%7C+Kafka+%7C+React;Always+learning.+Always+building." alt="Typing intro"/>
 </a>
 
 <br/>
 
-<a href="https://klbramhananda-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20%E2%86%92-00FFE5?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/></a>
+<a href="https://bk-portfolios.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20%E2%86%92-00FFE5?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/bramhanandakl/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:bramhanandakl2030@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=KLBramhananda&color=00ffe5&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
@@ -47,10 +47,10 @@ name       : Bramhananda K L
 role       : Software Engineer
 company    : HG Infotech, Bengaluru (On-site)
 experience : 2+ Years
-focus      : Full Stack · Multi-Tenant SaaS · Enterprise Applications · AI Integration
-speciality : Node.js · TypeScript · PostgreSQL (RLS) · Java · Spring Boot · React · SAP BTP
+focus      : Full Stack · Multi-Tenant SaaS · Product Delivery
+speciality : Node.js · TypeScript · PostgreSQL (RLS) · Java · Spring Boot · React · Python
 email      : bramhanandakl2030@gmail.com
-portfolio  : https://klbramhananda-portfolio.vercel.app
+portfolio  : https://bk-portfolios.vercel.app
 status     : Open to Full Stack, Backend & AI Opportunities 🚀
 ```
 
@@ -72,10 +72,11 @@ status     : Open to Full Stack, Backend & AI Opportunities 🚀
 ![API Gateway](https://img.shields.io/badge/API%20Gateway-%23424242.svg?style=for-the-badge)
 
 ### 🤖 AI
-![LLM Integration](https://img.shields.io/badge/LLM%20Integration-%234285F4.svg?style=for-the-badge)
-![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-%230078D4.svg?style=for-the-badge)
-![AI Chatbot](https://img.shields.io/badge/AI%20Chatbot-%2300C853.svg?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-%23000000.svg?style=for-the-badge)
+![Spring AI](https://img.shields.io/badge/Spring%20AI-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-%234285F4.svg?style=for-the-badge)
+![OCR](https://img.shields.io/badge/OCR%20(Tesseract)-%2300C853.svg?style=for-the-badge)
+
+*Knowledge of LLM integration and AI agents*
 
 ### 🔶 Frontend
 ![React](https://img.shields.io/badge/React-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black)
@@ -84,14 +85,19 @@ status     : Open to Full Stack, Backend & AI Opportunities 🚀
 ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-%2306B6D4.svg?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### 🗄️ Data, Cloud & Enterprise
+### 🗄️ Data & Cloud
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%234169E1.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
+
+### 📚 Currently Learning
 ![SAP BTP](https://img.shields.io/badge/SAP%20BTP-%230FAAFF.svg?style=for-the-badge&logo=sap&logoColor=white)
-![SAP HANA Cloud](https://img.shields.io/badge/SAP%20HANA%20Cloud-%230FAAFF.svg?style=for-the-badge&logo=sap&logoColor=white)
-![ERPNext](https://img.shields.io/badge/ERPNext-%230089FF.svg?style=for-the-badge)
+![SAP HANA](https://img.shields.io/badge/SAP%20HANA-%230FAAFF.svg?style=for-the-badge&logo=sap&logoColor=white)
+![ERP](https://img.shields.io/badge/ERP%20Concepts-%230089FF.svg?style=for-the-badge)
+
+*Self-study, not yet used in paid work*
 
 ### ⚙️ Tools & Practices
 ![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
@@ -116,15 +122,16 @@ status     : Open to Full Stack, Backend & AI Opportunities 🚀
 <summary><b>🟢 10xTA — AI-Powered Talent Acquisition Platform (B2B Multi-Tenant SaaS)</b> · <i>Apr 2026 – Present</i></summary>
 <br/>
 
-- 🧭 Leading the **Recruiter module**, owning technical planning, Jira task breakdown, dependencies and delivery coordination across engineering and product teams
-- 🤖 Developing an **AI-powered interview scheduling system**: AI-conducted, human-led and hybrid interviews, with scheduling, rescheduling, cancellation and **RBAC** for recruiters, hiring managers and admins
-- ⚡ Building scalable **RESTful APIs with Node.js and TypeScript** for jobs, candidates, applications, interviews and scheduling, following microservices and API Gateway patterns
-- 🔐 Implementing secure **multi-tenant PostgreSQL** with **Row-Level Security (RLS)** and tenant-aware authorization for client data isolation
-- 🔍 Analysing **400+ product features** against Figma designs, the codebase, APIs, database models and Jira requirements to surface gaps, risks and roadmap priorities
-- ☁️ Participating in the **SAP HANA Cloud** and **SAP SuccessFactors** migration and environment configuration management
-- 🤝 Collaborating with product owners, architects, designers and QA in Agile/Scrum
+- 🧭 **Project Lead** (additional responsibility assigned by the CEO): lead a **10+ member team** across all modules, owning technical planning, Jira task breakdown, dependencies and delivery, while continuing hands-on development
+- 📝 Work with the product owner to gather and write requirements and user stories, clarify scope for developers and run product demos
+- 🚀 **Delivered Release 1**, shipping the market-required feature set to users
+- 🛡️ Developed **RBAC** for recruiters, hiring managers and administrators, and built Hiring Manager and Admin module features
+- ⚡ Build **RESTful APIs with Node.js and TypeScript** for jobs, candidates, applications, interviews and scheduling, following microservices and API Gateway patterns
+- 🔐 Implement **multi-tenant PostgreSQL** with **Row-Level Security (RLS)** and tenant-aware authorization to isolate client data
+- 🔍 Analysed **400+ product features** against Figma designs, the codebase, APIs, database models and Jira to identify gaps, risks and roadmap priorities
+- 🤝 Run the daily Scrum with the developers
 
-`Node.js` `TypeScript` `PostgreSQL` `RLS` `RBAC` `Microservices` `API Gateway` `SAP HANA Cloud` `SAP SuccessFactors`
+`Node.js` `TypeScript` `PostgreSQL` `RLS` `RBAC` `Microservices` `API Gateway`
 
 </details>
 
@@ -149,10 +156,8 @@ status     : Open to Full Stack, Backend & AI Opportunities 🚀
 <summary><b>📦 Procurement Service Platform</b></summary>
 <br/>
 
-- 🧩 Contributed to full-stack development using Java, Spring Boot, MongoDB, JavaScript, HTML and CSS
-- 🔄 Built internal modules to streamline procurement workflows across Sales, HR and Finance
-- 📉 **Reduced manual coordination efforts by 35%** through process automation
-- 🤖 Assisted in developing AI-assisted candidate matching and recruitment workflow features
+- 🧩 Built full-stack procurement modules for Sales, HR and Finance teams using Java, Spring Boot, MongoDB and JavaScript, **reducing manual coordination effort by 35%** through process automation
+- 🤖 Contributed to AI-assisted candidate matching and recruitment workflow features
 
 `Java` `Spring Boot` `MongoDB` `JavaScript`
 
@@ -175,25 +180,27 @@ status     : Open to Full Stack, Backend & AI Opportunities 🚀
 
 | | |
 |---|---|
-| 🤖 | AI, human-led & hybrid interview scheduling |
+| 🚀 | Release 1 delivered |
 | 🔐 | Multi-tenant PostgreSQL with RLS |
-| 🛡️ | RBAC for recruiters, managers, admins |
+| 🛡️ | RBAC, Hiring Manager & Admin modules |
 | ⚡ | Node.js + TypeScript microservices |
-| 🧭 | Recruiter module lead |
+| 🧭 | Project lead, 10+ member team |
 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 S2P Matrix
-*AI-Powered Source-to-Pay Procurement*
+### 🧾 Sello
+*Purchase-to-Pay Platform for Manufacturers · Personal Project · Apr 2026 – Present*
+
+<img src="./assets/sello-login.png" alt="Sello login screen with sample data" width="100%"/>
 
 | | |
 |---|---|
-| 🤖 | Procurement assistant with conversation memory |
-| 📦 | Vendors · RFQ · PO · GRN · Invoices |
-| 💳 | Payments, reconciliation, audit trail |
-| 📊 | Procurement dashboards & ERP console |
-| 🧠 | Extensible LLM architecture (local → cloud models) |
+| ⚖️ | Rule-based three-way matching, 40,000-invoice simulation with zero mismatches |
+| ⚡ | Python, FastAPI, MySQL, React & TypeScript, 118 REST API endpoints |
+| 📄 | Invoice capture with OCR (Tesseract) |
+| 🔐 | RBAC, tenant isolation, two-factor login, audit trail |
+| ✅ | 1,186 automated tests, Docker, GitHub Actions |
 
 </td>
 </tr>
@@ -242,12 +249,11 @@ status     : Open to Full Stack, Backend & AI Opportunities 🚀
 
 ```text
 🏅 Promoted from Junior Software Engineer to Software Engineer within 6 months
-🧭 Leading the Recruiter module of 10xTA, a B2B multi-tenant SaaS platform
+🧭 Project Lead on 10xTA, a B2B multi-tenant SaaS platform (10+ member team)
 🔐 Built multi-tenant PostgreSQL isolation with Row-Level Security
 🔍 Analysed 400+ product features to drive roadmap priorities
 ⚙️ Reduced manual coordination efforts by 35% through process automation
 📡 Implemented Kafka-based event-driven architectures
-☁️ SAP HANA Cloud & SAP SuccessFactors migration
 ☕ Java – HackerRank Certified
 ☁️ AWS Cloud Computing – AWS Training & Certification
 🎓 Full Stack Web Development + DSA Training
@@ -268,7 +274,7 @@ status     : Open to Full Stack, Backend & AI Opportunities 🚀
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00FFE5?style=for-the-badge&logo=vercel&logoColor=black)](https://klbramhananda-portfolio.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00FFE5?style=for-the-badge&logo=vercel&logoColor=black)](https://bk-portfolios.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bramhanandakl/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KLBramhananda)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bramhanandakl2030@gmail.com)
